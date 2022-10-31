@@ -1,1 +1,1 @@
-Welcome to the arrakis wiki!
+Welcome to the arakis wiki!
